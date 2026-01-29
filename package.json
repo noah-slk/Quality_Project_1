@@ -1,0 +1,21 @@
+{
+  "name": "qualite-logiciel",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "chromium-exercice": "npx playwright test forms.spec.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@faker-js/faker": "^10.2.0",
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.10",
+    "dotenv-cli": "^11.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
